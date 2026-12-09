@@ -1,0 +1,3902 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: craft-i18n common\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "% of all commits"
+msgstr "कुल कमिट का %"
+
+msgid "(Custom)"
+msgstr ""
+
+msgid "(none)"
+msgstr "(कोई नहीं)"
+
+msgid "1 file"
+msgstr "1 फ़ाइल"
+
+msgid "16 bit"
+msgstr "16 बिट"
+
+msgid "24 bit"
+msgstr ""
+
+msgid "24 bits/pixel"
+msgstr ""
+
+msgid "32 bit"
+msgstr ""
+
+msgid "32 bits/pixel"
+msgstr ""
+
+msgid "8 bit"
+msgstr "8 बिट"
+
+msgid "About"
+msgstr "के बारे में"
+
+msgid "Absolute"
+msgstr ""
+
+msgid "Absolute Colorimetric"
+msgstr ""
+
+msgid "Accented Edges"
+msgstr ""
+
+msgid "Accessibility"
+msgstr "ऐक्सेसिबिलिटी"
+
+msgid "Accurate"
+msgstr ""
+
+msgid "Actions"
+msgstr "एक्शन्स"
+
+msgid "Activate Panel"
+msgstr ""
+
+msgid "Active"
+msgstr "सक्रिय"
+
+msgid "Actual Size"
+msgstr "वास्तविक आकार"
+
+msgid "Adaptive"
+msgstr ""
+
+msgid "Add"
+msgstr "जोड़ें"
+
+msgid "Add a comment"
+msgstr "टिप्पणी जोड़ें"
+
+msgid "Add Guide"
+msgstr ""
+
+msgid "Add to Dictionary"
+msgstr ""
+
+msgid "Add to favorites"
+msgstr ""
+
+msgid "Add to Swatches"
+msgstr ""
+
+msgid "Adjust"
+msgstr ""
+
+msgid "Adjustments"
+msgstr "समायोजन"
+
+msgid "Advanced"
+msgstr "उन्नत"
+
+msgid "Align"
+msgstr "संरेखित करें"
+
+msgid "Align center"
+msgstr ""
+
+msgid "Align Left"
+msgstr ""
+
+msgid "Align left"
+msgstr "बाएँ संरेखित करें"
+
+msgid "Align Right"
+msgstr ""
+
+msgid "Align right"
+msgstr "दाएँ संरेखित करें"
+
+msgid "Align Text"
+msgstr ""
+
+msgid "Align to Selection"
+msgstr ""
+
+msgid "Alignment"
+msgstr ""
+
+msgid "Alignment:"
+msgstr "संरेखण:"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "All Caps"
+msgstr ""
+
+msgid "All Categories"
+msgstr ""
+
+msgid "All files"
+msgstr "सभी फ़ाइलें"
+
+msgid "All Layers"
+msgstr "सभी लेयर्स"
+
+msgid "All pages"
+msgstr "सभी पृष्ठ"
+
+msgid "All Slices"
+msgstr ""
+
+msgid "Alpha"
+msgstr ""
+
+msgid "Alt"
+msgstr ""
+
+msgid "Always"
+msgstr "हमेशा"
+
+msgid "Amount"
+msgstr "मात्रा"
+
+msgid "Amount:"
+msgstr ""
+
+msgid "Angle"
+msgstr "कोण"
+
+msgid "Angle:"
+msgstr "एंगल:"
+
+msgid "Angular"
+msgstr ""
+
+msgid "Animation"
+msgstr ""
+
+msgid "Animation effects"
+msgstr "एनिमेशन प्रभाव"
+
+msgid "Anti-Alias"
+msgstr ""
+
+msgid "Anti-alias"
+msgstr ""
+
+msgid "Any"
+msgstr "कोई भी"
+
+msgid "Appearance"
+msgstr "स्वरूप"
+
+msgctxt "theme"
+msgid "Appearance"
+msgstr "स्वरूप"
+
+msgid "Appearance Settings…"
+msgstr ""
+
+msgid "Application"
+msgstr "ऐप्लिकेशन"
+
+msgid "Apply"
+msgstr "लागू करें"
+
+msgid "Apply Character Style"
+msgstr ""
+
+msgid "Apply Data Set"
+msgstr ""
+
+msgid "Apply to:"
+msgstr ""
+
+msgid "Arc"
+msgstr ""
+
+msgid "Area"
+msgstr ""
+
+msgid "Arrange"
+msgstr "व्यवस्थित करें"
+
+msgid "Arrow"
+msgstr "तीर"
+
+msgid "Arrows"
+msgstr ""
+
+msgid "Artboard"
+msgstr ""
+
+msgid "Artboards"
+msgstr ""
+
+msgid "ArtCraft"
+msgstr ""
+
+msgid "ArtCraft Website"
+msgstr ""
+
+msgid "ArtCraft website"
+msgstr "ArtCraft वेबसाइट"
+
+msgid "Artistic"
+msgstr ""
+
+msgid "Ascending"
+msgstr ""
+
+msgid "Aspect Ratio"
+msgstr "पहलू अनुपात"
+
+msgid "Assign"
+msgstr ""
+
+msgid "Assign Profile…"
+msgstr ""
+
+msgid "Audio"
+msgstr ""
+
+msgid "Author"
+msgstr "लेखक"
+
+msgid "Author:"
+msgstr ""
+
+msgid "Auto"
+msgstr "स्वचालित"
+
+msgid "Auto ({percent}%)"
+msgstr "स्वतः ({percent}%)"
+
+msgid "Auto Color"
+msgstr ""
+
+msgid "Automate"
+msgstr ""
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Automatically"
+msgstr "स्वचालित"
+
+msgid "AutoSave"
+msgstr ""
+
+msgid "Available"
+msgstr "उपलब्ध"
+
+msgid "Average"
+msgstr ""
+
+msgid "Background"
+msgstr "पृष्ठभूमि"
+
+msgid "Background Color"
+msgstr ""
+
+msgid "Background Contents"
+msgstr ""
+
+msgid "Backspace"
+msgstr ""
+
+msgid "Balance"
+msgstr "संतुलन"
+
+msgid "Bar"
+msgstr ""
+
+msgid "Baseline"
+msgstr ""
+
+msgid "Baseline Shift"
+msgstr ""
+
+msgid "Basic"
+msgstr ""
+
+msgid "Basic Latin"
+msgstr ""
+
+msgid "Batch"
+msgstr ""
+
+msgid "Batch…"
+msgstr ""
+
+msgid "Bend:"
+msgstr ""
+
+msgid "Bicubic"
+msgstr ""
+
+msgid "Binary assets added"
+msgstr "जोड़े गए बाइनरी एसेट"
+
+msgid "Binary assets removed"
+msgstr "हटाए गए बाइनरी एसेट"
+
+msgid "Bitmap"
+msgstr ""
+
+msgid "Black"
+msgstr "काला"
+
+msgid "Black & White"
+msgstr ""
+
+msgid "Black and white"
+msgstr "काला-सफ़ेद"
+
+msgid "Black Intensity"
+msgstr ""
+
+msgid "Blacks"
+msgstr "ब्लैक्स"
+
+msgid "Blend Mode"
+msgstr ""
+
+msgid "Blending Mode"
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+msgid "Blocks"
+msgstr ""
+
+msgid "Blue"
+msgstr "नीला"
+
+msgid "Blur"
+msgstr ""
+
+msgid "Blur Angle"
+msgstr ""
+
+msgid "Bold"
+msgstr "बोल्ड"
+
+msgid "Border"
+msgstr ""
+
+msgid "Border Thickness"
+msgstr ""
+
+msgid "Borders"
+msgstr ""
+
+msgid "Both"
+msgstr "दोनों"
+
+msgid "Both sides"
+msgstr "दोनों ओर"
+
+msgid "Bottom"
+msgstr "नीचे"
+
+msgid "Bottom Left"
+msgstr ""
+
+msgid "Bottom Right"
+msgstr ""
+
+msgid "Bottom:"
+msgstr "नीचे:"
+
+msgid "Break Link"
+msgstr ""
+
+msgid "Brick"
+msgstr ""
+
+msgid "Brightness"
+msgstr ""
+
+msgid "Bring Forward"
+msgstr ""
+
+msgid "Bring to Front"
+msgstr ""
+
+msgid "Brown"
+msgstr ""
+
+msgid "Browse"
+msgstr ""
+
+msgid "Browse…"
+msgstr "ब्राउज़ करें…"
+
+msgid "Brush Size"
+msgstr ""
+
+msgid "Brush Strokes"
+msgstr ""
+
+msgid "Brushes"
+msgstr "ब्रश"
+
+msgid "Bulge"
+msgstr ""
+
+msgid "Bullet"
+msgstr ""
+
+msgid "Burlap"
+msgstr ""
+
+msgid "Calculate"
+msgstr "गणना करें"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Canvas"
+msgstr ""
+
+msgid "Caption"
+msgstr ""
+
+msgid "Cascade"
+msgstr ""
+
+msgid "Case Sensitive"
+msgstr ""
+
+msgid "Category"
+msgstr "श्रेणी"
+
+msgid "Category:"
+msgstr "श्रेणी:"
+
+msgid "Cell Size"
+msgstr ""
+
+msgid "Center"
+msgstr "केंद्र"
+
+msgid "Center X"
+msgstr ""
+
+msgid "Center Y"
+msgstr ""
+
+msgid "Centered"
+msgstr ""
+
+msgid "Centimeters"
+msgstr "सेंटीमीटर"
+
+msgid "Chamfer"
+msgstr ""
+
+msgid "Change"
+msgstr "बदलें"
+
+msgid "Change All"
+msgstr ""
+
+msgid "Change Case"
+msgstr ""
+
+msgid "Change Panel Layout"
+msgstr ""
+
+msgid "Channel"
+msgstr ""
+
+msgid "Channel Mixer"
+msgstr ""
+
+msgid "Channels"
+msgstr "चैनल्स"
+
+msgid "Character"
+msgstr ""
+
+msgid "Character Styles"
+msgstr ""
+
+msgid "Characters"
+msgstr "वर्ण"
+
+msgid "Check for Updates"
+msgstr ""
+
+msgid "Check for updates"
+msgstr "अपडेट के लिए जाँचें"
+
+msgid "Check Spelling…"
+msgstr ""
+
+msgid "Checkerboard"
+msgstr ""
+
+msgid "Choose…"
+msgstr "चुनें…"
+
+msgid "Circle"
+msgstr "वृत्त"
+
+msgid "City"
+msgstr ""
+
+msgid "Clarity"
+msgstr "स्पष्टता"
+
+msgid "Classic"
+msgstr ""
+
+msgid "Clear"
+msgstr "साफ़ करें"
+
+msgid "Clear All"
+msgstr "सभी साफ़ करें"
+
+msgid "Clear Guides"
+msgstr "गाइड्स हटाएं"
+
+msgid "Clear History"
+msgstr ""
+
+msgid "Clear Recent Files"
+msgstr "हाल की फ़ाइलें साफ़ करें"
+
+msgid "Clipboard"
+msgstr "क्लिपबोर्ड"
+
+msgid "Clipping Mask"
+msgstr ""
+
+msgid "Clone"
+msgstr ""
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid "Close (Esc)"
+msgstr "बंद करें (Esc)"
+
+msgid "Close All"
+msgstr "सभी बंद करें"
+
+msgid "Close Panel"
+msgstr ""
+
+msgid "Cmd"
+msgstr ""
+
+msgid "CMYK Color"
+msgstr "CMYK रंग"
+
+msgid "CMYK:"
+msgstr ""
+
+msgid "Coarse Dots"
+msgstr ""
+
+msgid "Collapse"
+msgstr "समेटें"
+
+msgid "Collate"
+msgstr "कॉलेट करें"
+
+msgid "Color"
+msgstr "रंग"
+
+msgid "Color Balance"
+msgstr ""
+
+msgid "Color Burn"
+msgstr ""
+
+msgid "Color Dodge"
+msgstr ""
+
+msgid "Color Management"
+msgstr ""
+
+msgid "Color Mode"
+msgstr ""
+
+msgid "Color Picker"
+msgstr ""
+
+msgid "Color Settings"
+msgstr ""
+
+msgid "Color Settings…"
+msgstr ""
+
+msgid "Color Space"
+msgstr ""
+
+msgid "Color Swatches"
+msgstr ""
+
+msgid "Color Table"
+msgstr "रंग तालिका"
+
+msgid "Color:"
+msgstr "रंग:"
+
+msgid "Colorize"
+msgstr ""
+
+msgid "Colors"
+msgstr ""
+
+msgid "Colors:"
+msgstr ""
+
+msgid "Color…"
+msgstr ""
+
+msgid "Colour"
+msgstr "रंग"
+
+msgid "Column width"
+msgstr ""
+
+msgid "Columns"
+msgstr "कॉलम"
+
+msgid "Columns:"
+msgstr ""
+
+msgid "Combine"
+msgstr "संयोजित करें"
+
+msgid "Command"
+msgstr "कमांड"
+
+msgid "Commands:"
+msgstr ""
+
+msgid "Comment"
+msgstr "टिप्पणी"
+
+msgid "Comments"
+msgstr "टिप्पणियाँ"
+
+msgid "Commits"
+msgstr "कमिट"
+
+msgid "Community"
+msgstr ""
+
+msgid "Company"
+msgstr "कंपनी"
+
+msgid "Compare"
+msgstr "तुलना करें"
+
+msgid "Comparison"
+msgstr ""
+
+msgid "Compatibility"
+msgstr "संगतता"
+
+msgid "Composite"
+msgstr ""
+
+msgid "Compression"
+msgstr "संपीड़न"
+
+msgid "Cone"
+msgstr ""
+
+msgid "Contains"
+msgstr ""
+
+msgid "Continue"
+msgstr "जारी रखें"
+
+msgid "Contrast"
+msgstr "कंट्रास्ट"
+
+msgid "Contributors"
+msgstr "योगदानकर्ता"
+
+msgid "Convert"
+msgstr "रूपांतरित करें"
+
+msgid "Convert to Shape"
+msgstr ""
+
+msgid "Convert to sRGB"
+msgstr ""
+
+msgid "Copies"
+msgstr ""
+
+msgid "Copies:"
+msgstr "प्रतियाँ:"
+
+msgid "Copy"
+msgstr "कॉपी करें"
+
+msgid "Copyright"
+msgstr ""
+
+msgid "Copyrighted"
+msgstr ""
+
+msgid "Corner"
+msgstr ""
+
+msgid "Corners"
+msgstr ""
+
+msgid "Correction"
+msgstr ""
+
+msgid "Couldn't open {name}: {e}"
+msgstr "{name} खोला नहीं जा सका: {e}"
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+msgctxt "@msg"
+msgid "Couldn't open {name}: {e}"
+msgstr ""
+
+msgid "Country"
+msgstr ""
+
+msgid "Crack Brightness"
+msgstr ""
+
+msgid "Crack Depth"
+msgstr ""
+
+msgid "Crack Spacing"
+msgstr ""
+
+msgid "Create"
+msgstr "बनाएँ"
+
+msgid "Create Clipping Mask"
+msgstr ""
+
+msgid "Crop"
+msgstr "क्रॉप करें"
+
+msgid "Cross"
+msgstr "क्रॉस"
+
+msgid "Crosshatch"
+msgstr ""
+
+msgid "Crystallize"
+msgstr ""
+
+msgid "Crystallize…"
+msgstr ""
+
+msgid "Ctrl"
+msgstr ""
+
+msgid "Current"
+msgstr ""
+
+msgid "Current page"
+msgstr "वर्तमान पृष्ठ"
+
+msgid "Current Time"
+msgstr ""
+
+msgid "Curvature"
+msgstr ""
+
+msgid "Curve"
+msgstr "कर्व"
+
+msgid "Curves"
+msgstr ""
+
+msgid "Curves…"
+msgstr "कर्व्स…"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "Customize…"
+msgstr ""
+
+msgid "Cut"
+msgstr "काटें"
+
+msgid "Cyan"
+msgstr ""
+
+msgid "Dark"
+msgstr "गहरा"
+
+msgid "Dark Gray"
+msgstr ""
+
+msgid "Dark gray"
+msgstr "गहरा ग्रे"
+
+msgid "Dark Strokes"
+msgstr ""
+
+msgid "Dark Theme"
+msgstr ""
+
+msgid "Darken"
+msgstr ""
+
+msgid "Darkness"
+msgstr ""
+
+msgid "Dashed"
+msgstr "डैश्ड"
+
+msgid "Data"
+msgstr ""
+
+msgid "Data Sets"
+msgstr ""
+
+msgid "Date"
+msgstr "दिनांक"
+
+msgid "Date and Time"
+msgstr ""
+
+msgid "Date Created"
+msgstr ""
+
+msgid "Date format"
+msgstr "तिथि प्रारूप"
+
+msgid "Dates"
+msgstr "तिथियाँ"
+
+msgid "De-Interlace"
+msgstr ""
+
+msgid "Decrease Font Size"
+msgstr ""
+
+msgid "Default"
+msgstr "डिफ़ॉल्ट"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "Delete Brush"
+msgstr ""
+
+msgid "Delete Group"
+msgstr ""
+
+msgid "Delete Layer"
+msgstr "लेयर हटाएँ"
+
+msgid "Delete Mask"
+msgstr ""
+
+msgid "Delete Style"
+msgstr ""
+
+msgid "Delete Workspace"
+msgstr ""
+
+msgid "Deleted"
+msgstr "हटाया गया"
+
+msgid "Delete…"
+msgstr ""
+
+msgid "Depth"
+msgstr ""
+
+msgid "Desaturate"
+msgstr ""
+
+msgid "Descending"
+msgstr ""
+
+msgid "Description"
+msgstr "विवरण"
+
+msgid "Description:"
+msgstr "विवरण:"
+
+msgid "Deselect"
+msgstr "अचयनित करें"
+
+msgid "Deselect All"
+msgstr ""
+
+msgid "Destination"
+msgstr ""
+
+msgid "Destination:"
+msgstr ""
+
+msgid "Details"
+msgstr "विवरण"
+
+msgid "Diagonal"
+msgstr ""
+
+msgid "Diameter"
+msgstr ""
+
+msgid "Diameter:"
+msgstr ""
+
+msgid "Diamond"
+msgstr "डायमंड"
+
+msgid "Difference"
+msgstr ""
+
+msgid "Diffuse Glow"
+msgstr ""
+
+msgid "Diffusion"
+msgstr ""
+
+msgid "Digits"
+msgstr ""
+
+msgid "Dimensions"
+msgstr ""
+
+msgid "Direct Selection Tool"
+msgstr "डायरेक्ट चयन टूल"
+
+msgid "Direction"
+msgstr ""
+
+msgid "Direction Balance"
+msgstr ""
+
+msgid "Direction:"
+msgstr "दिशा:"
+
+msgid "Discard"
+msgstr "छोड़ दें"
+
+msgid "Discord"
+msgstr ""
+
+msgid "Discretionary Ligatures"
+msgstr ""
+
+msgid "Dismiss"
+msgstr "छिपाएँ"
+
+msgid "Display"
+msgstr "डिस्प्ले"
+
+msgid "Display name"
+msgstr "प्रदर्शित नाम"
+
+msgid "Distance"
+msgstr "दूरी"
+
+msgid "Distort"
+msgstr "विरूपित करें"
+
+msgid "Distortion"
+msgstr ""
+
+msgid "Distribute"
+msgstr "वितरित करें"
+
+msgid "Divide"
+msgstr ""
+
+msgid "Dock Panel"
+msgstr ""
+
+msgid "Document"
+msgstr "दस्तावेज़"
+
+msgid "Document Title"
+msgstr "दस्तावेज़ का शीर्षक"
+
+msgid "Documents"
+msgstr "दस्तावेज़"
+
+msgid "Don't Save"
+msgstr "सहेजें नहीं"
+
+msgid "Done"
+msgstr "पूर्ण"
+
+msgid "Dot"
+msgstr "बिंदु"
+
+msgid "Dots"
+msgstr ""
+
+msgid "Dotted"
+msgstr ""
+
+msgid "Double-click"
+msgstr "डबल-क्लिक"
+
+msgid "Down"
+msgstr ""
+
+msgid "Download"
+msgstr "डाउनलोड"
+
+msgid "Draft"
+msgstr "ड्राफ़्ट"
+
+msgid "Draw"
+msgstr "ड्रॉ"
+
+msgid "Drop Shadow"
+msgstr ""
+
+msgid "Drop Shadow…"
+msgstr ""
+
+msgid "Duplicate"
+msgstr "प्रतिलिपि बनाएँ"
+
+msgid "Duplicate Layer"
+msgstr ""
+
+msgid "Duplicate…"
+msgstr "डुप्लिकेट करें…"
+
+msgid "Duplication"
+msgstr ""
+
+msgid "Duration"
+msgstr ""
+
+msgid "Dutch"
+msgstr ""
+
+msgid "Dynamic"
+msgstr "डायनामिक"
+
+msgid "Dynamics"
+msgstr ""
+
+msgid "Edge"
+msgstr ""
+
+msgid "Edge Brightness"
+msgstr ""
+
+msgid "Edge Intensity"
+msgstr ""
+
+msgid "Edge Only"
+msgstr ""
+
+msgid "Edge Simplicity"
+msgstr ""
+
+msgid "Edge Thickness"
+msgstr ""
+
+msgid "Edge Width"
+msgstr ""
+
+msgid "Edit"
+msgstr "एडिट"
+
+msgid "Edit Contents"
+msgstr ""
+
+msgid "Edit Original"
+msgstr ""
+
+msgid "Edit Toolbar"
+msgstr ""
+
+msgid "Editing"
+msgstr ""
+
+msgid "Edit…"
+msgstr ""
+
+msgid "Effect"
+msgstr ""
+
+msgid "Effects"
+msgstr "इफ़ेक्ट्स"
+
+msgid "Elevation"
+msgstr ""
+
+msgid "Eliminate"
+msgstr ""
+
+msgid "Ellipse"
+msgstr ""
+
+msgid "Ellipse Tool"
+msgstr "एलिप्स टूल"
+
+msgid "Ellipsis"
+msgstr ""
+
+msgid "Em Dash"
+msgstr ""
+
+msgid "Em Space"
+msgstr ""
+
+msgid "Embed"
+msgstr ""
+
+msgid "Emboss"
+msgstr ""
+
+msgid "En Dash"
+msgstr ""
+
+msgid "En Space"
+msgstr ""
+
+msgid "Enable"
+msgstr "सक्षम करें"
+
+msgid "Endpoint"
+msgstr "अंत बिंदु"
+
+msgid "Enlarged"
+msgstr ""
+
+msgid "Enter"
+msgstr ""
+
+msgid "Entire Font"
+msgstr ""
+
+msgid "Envelope DL"
+msgstr ""
+
+msgid "Erase"
+msgstr "मिटाएँ"
+
+msgid "Eraser"
+msgstr "इरेज़र"
+
+msgid "Eraser Tool"
+msgstr "इरेज़र टूल"
+
+msgid "Error"
+msgstr "त्रुटि"
+
+msgid "Even Fields"
+msgstr ""
+
+msgid "Even pages only"
+msgstr "केवल सम पृष्ठ"
+
+msgid "Exact"
+msgstr ""
+
+msgid "Example: {sample}"
+msgstr "उदाहरण: {sample}"
+
+msgid "Exclusion"
+msgstr ""
+
+msgid "Exit"
+msgstr "बाहर निकलें"
+
+msgid "Expand"
+msgstr "विस्तृत करें"
+
+msgid "Export"
+msgstr "एक्सपोर्ट करें"
+
+msgid "Export As"
+msgstr ""
+
+msgid "Export As…"
+msgstr "इस रूप में एक्सपोर्ट करें…"
+
+msgid "Export Options"
+msgstr ""
+
+msgid "Export PDF"
+msgstr ""
+
+msgid "Export to"
+msgstr ""
+
+msgid "Exported to {path}"
+msgstr ""
+
+msgid "Exported {path}"
+msgstr ""
+
+msgid "Export…"
+msgstr ""
+
+msgid "Exposure"
+msgstr "एक्सपोज़र"
+
+msgid "Expression"
+msgstr ""
+
+msgid "Extract"
+msgstr "निकालें"
+
+msgid "Eyedropper"
+msgstr ""
+
+msgid "Eyedropper Tool"
+msgstr "आईड्रॉपर टूल"
+
+msgid "Faded Film"
+msgstr ""
+
+msgid "Fast"
+msgstr ""
+
+msgid "Favorites"
+msgstr ""
+
+msgid "Feather"
+msgstr "फ़ेदर"
+
+msgid "Field"
+msgstr "फ़ील्ड"
+
+msgid "Field properties"
+msgstr "फ़ील्ड गुण"
+
+msgid "Fields"
+msgstr "फ़ील्ड"
+
+msgid "Fields:"
+msgstr ""
+
+msgid "File"
+msgstr "फ़ाइल"
+
+msgid "File Format"
+msgstr ""
+
+msgid "File Handling"
+msgstr ""
+
+msgid "File Info…"
+msgstr "फ़ाइल जानकारी…"
+
+msgid "File Name"
+msgstr "फ़ाइल का नाम"
+
+msgid "File Size"
+msgstr ""
+
+msgid "Files"
+msgstr "फ़ाइलें"
+
+msgid "Fill"
+msgstr "भरें"
+
+msgid "Fill:"
+msgstr ""
+
+msgid "Filter"
+msgstr "फ़िल्टर"
+
+msgid "Find"
+msgstr ""
+
+msgid "Find and Replace"
+msgstr ""
+
+msgid "Find Next"
+msgstr ""
+
+msgid "Find:"
+msgstr ""
+
+msgid "Find…"
+msgstr "खोजें…"
+
+msgid "Fine Dots"
+msgstr ""
+
+msgid "Finish"
+msgstr ""
+
+msgid "First"
+msgstr "पहला"
+
+msgid "First commit"
+msgstr "पहला कमिट"
+
+msgid "Fit"
+msgstr "फ़िट"
+
+msgid "Fit in View"
+msgstr "दृश्य में फ़िट करें"
+
+msgid "Fixed"
+msgstr ""
+
+msgid "Flash"
+msgstr ""
+
+msgid "Flatten"
+msgstr "फ़्लैटन करें"
+
+msgid "Flip"
+msgstr ""
+
+msgid "Flip Horizontal"
+msgstr "क्षैतिज पलटें"
+
+msgid "Flip Vertical"
+msgstr "लंबवत पलटें"
+
+msgid "Focus"
+msgstr ""
+
+msgid "Folder"
+msgstr "फ़ोल्डर"
+
+msgid "Font"
+msgstr "फ़ॉन्ट"
+
+msgid "Font Size"
+msgstr ""
+
+msgid "Font size"
+msgstr "फ़ॉन्ट आकार"
+
+msgid "Font Size:"
+msgstr "फ़ॉन्ट आकार:"
+
+msgid "Font:"
+msgstr "फ़ॉन्ट:"
+
+msgid "Fonts"
+msgstr "फ़ॉन्ट"
+
+msgid "Format"
+msgstr "प्रारूप"
+
+msgid "Format:"
+msgstr "प्रारूप:"
+
+msgid "Fractions"
+msgstr ""
+
+msgid "Frame"
+msgstr "फ़्रेम"
+
+msgid "Free"
+msgstr ""
+
+msgid "Free Transform"
+msgstr "मुक्त रूपांतरण"
+
+msgid "French"
+msgstr ""
+
+msgid "Frequency"
+msgstr ""
+
+msgid "From"
+msgstr "से"
+
+msgid "Frosted"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Full Screen"
+msgstr "फ़ुल स्क्रीन"
+
+msgid "Full Screen Mode"
+msgstr ""
+
+msgid "Functions"
+msgstr ""
+
+msgid "Gamma"
+msgstr "गामा"
+
+msgid "Gamma Correction"
+msgstr ""
+
+msgid "Gamut Warning"
+msgstr ""
+
+msgid "Gaussian Blur"
+msgstr ""
+
+msgid "Gaussian Blur…"
+msgstr ""
+
+msgid "General"
+msgstr "सामान्य"
+
+msgid "General…"
+msgstr "सामान्य…"
+
+msgid "Generate"
+msgstr ""
+
+msgid "Geometry"
+msgstr ""
+
+msgid "German"
+msgstr ""
+
+msgid "GitHub"
+msgstr ""
+
+msgid "Glass"
+msgstr "काँच"
+
+msgid "Global"
+msgstr "ग्लोबल"
+
+msgid "Glow"
+msgstr ""
+
+msgid "Glow Brightness"
+msgstr ""
+
+msgid "Glow Size"
+msgstr ""
+
+msgid "Glyphs"
+msgstr ""
+
+msgid "Good"
+msgstr ""
+
+msgid "Gradient"
+msgstr ""
+
+msgid "Gradient Tool"
+msgstr "ग्रेडिएंट टूल"
+
+msgid "Gradients"
+msgstr "ग्रेडिएंट्स"
+
+msgid "Grain"
+msgstr "ग्रेन"
+
+msgid "Grain Type"
+msgstr ""
+
+msgid "Graininess"
+msgstr ""
+
+msgid "Grainy Dots"
+msgstr ""
+
+msgid "Graphic"
+msgstr "ग्राफ़िक"
+
+msgid "Graphics"
+msgstr ""
+
+msgid "Gray"
+msgstr "ग्रे"
+
+msgid "Gray Gamma 2.2"
+msgstr ""
+
+msgid "Grayscale"
+msgstr "ग्रेस्केल"
+
+msgid "Green"
+msgstr "हरा"
+
+msgid "Grid"
+msgstr ""
+
+msgid "Grid Size:"
+msgstr ""
+
+msgid "Grid view"
+msgstr ""
+
+msgid "Gridline every"
+msgstr ""
+
+msgid "Group"
+msgstr ""
+
+msgid "Group with"
+msgstr ""
+
+msgid "Groups"
+msgstr ""
+
+msgid "Grout Width"
+msgstr ""
+
+msgid "Guides"
+msgstr "गाइड्स"
+
+msgid "Halftone Pattern"
+msgstr ""
+
+msgid "Hand"
+msgstr "हैंड"
+
+msgid "Hand Tool"
+msgstr "हैंड टूल"
+
+msgid "Hard"
+msgstr ""
+
+msgid "Hard Light"
+msgstr ""
+
+msgid "Hard Mix"
+msgstr ""
+
+msgid "Headings"
+msgstr "शीर्षक"
+
+msgid "Heart"
+msgstr ""
+
+msgid "Height"
+msgstr "ऊँचाई"
+
+msgid "Height:"
+msgstr "ऊँचाई:"
+
+msgid "Help"
+msgstr "सहायता"
+
+msgid "Hexagon"
+msgstr ""
+
+msgid "Hidden"
+msgstr ""
+
+msgid "Hidden text"
+msgstr "छिपा हुआ पाठ"
+
+msgid "Hide"
+msgstr ""
+
+msgid "Hide All"
+msgstr "सभी छिपाएँ"
+
+msgid "Hide Grid"
+msgstr ""
+
+msgid "Hide Others"
+msgstr "अन्य छुपाएं"
+
+msgid "High"
+msgstr "उच्च"
+
+msgid "High Pass"
+msgstr ""
+
+msgid "High Resolution"
+msgstr "उच्च रिज़ॉल्यूशन"
+
+msgid "High resolution"
+msgstr "उच्च रेज़ोल्यूशन"
+
+msgid "Highlight Area"
+msgstr ""
+
+msgid "Highlights"
+msgstr "हाइलाइट्स"
+
+msgid "Hindi"
+msgstr ""
+
+msgid "Histogram"
+msgstr ""
+
+msgid "History"
+msgstr "हिस्ट्री"
+
+msgid "Hollow"
+msgstr ""
+
+msgid "Home"
+msgstr "होम"
+
+msgid "Horizontal"
+msgstr "क्षैतिज"
+
+msgid "Horizontal scale"
+msgstr "क्षैतिज स्केल"
+
+msgid "Horizontally"
+msgstr "क्षैतिज रूप से"
+
+msgid "Hue"
+msgstr "ह्यू"
+
+msgid "Hue Shift"
+msgstr ""
+
+msgid "Hue/Saturation…"
+msgstr "ह्यू/सैचुरेशन…"
+
+msgid "Hyphenation"
+msgstr ""
+
+msgid "Icon"
+msgstr "आइकन"
+
+msgid "Ignore"
+msgstr ""
+
+msgid "Ignore All"
+msgstr ""
+
+msgid "Image"
+msgstr "इमेज"
+
+msgid "Image Size"
+msgstr ""
+
+msgid "Images"
+msgstr ""
+
+msgid "Import"
+msgstr "इम्पोर्ट करें"
+
+msgid "Import…"
+msgstr ""
+
+msgid "Inches"
+msgstr "इंच"
+
+msgid "Increase Font Size"
+msgstr ""
+
+msgid "Index"
+msgstr "इंडेक्स"
+
+msgid "Inflate"
+msgstr ""
+
+msgid "Info"
+msgstr "जानकारी"
+
+msgid "Inner Glow…"
+msgstr ""
+
+msgid "Input:"
+msgstr ""
+
+msgid "Insert"
+msgstr "प्रविष्ट करें"
+
+msgid "Inside"
+msgstr "अंदर"
+
+msgid "Inspect Document"
+msgstr ""
+
+msgid "Install Plug-in"
+msgstr ""
+
+msgid "Install Plug-in…"
+msgstr ""
+
+msgid "Intensity"
+msgstr ""
+
+msgid "Interface"
+msgstr ""
+
+msgid "Interface Language"
+msgstr ""
+
+msgid "Interface language"
+msgstr "इंटरफ़ेस भाषा"
+
+msgid "Interface Theme"
+msgstr ""
+
+msgid "Interlaced"
+msgstr ""
+
+msgid "Interpolation"
+msgstr "इंटरपोलेशन"
+
+msgid "Intersect"
+msgstr ""
+
+msgid "Intersection"
+msgstr "प्रतिच्छेदन"
+
+msgid "Invert"
+msgstr "इन्वर्ट"
+
+msgid "Invert Mask"
+msgstr ""
+
+msgid "Isolate"
+msgstr ""
+
+msgid "Italian"
+msgstr ""
+
+msgid "Italic"
+msgstr "इटैलिक"
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Join"
+msgstr ""
+
+msgid "Join our Discord"
+msgstr "हमारे Discord से जुड़ें"
+
+msgid "Join the ArtCraft Discord"
+msgstr "ArtCraft Discord से जुड़ें"
+
+msgid "Join the ArtCraft Discord…"
+msgstr ""
+
+msgid "Join us on Discord"
+msgstr ""
+
+msgid "just now"
+msgstr "अभी-अभी"
+
+msgid "Justification"
+msgstr ""
+
+msgid "Justify"
+msgstr "जस्टिफ़ाई"
+
+msgid "Keep:"
+msgstr ""
+
+msgid "Kerning"
+msgstr ""
+
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+msgid "Keyboard Shortcuts…"
+msgstr ""
+
+msgid "Keywords"
+msgstr "कीवर्ड"
+
+msgid "Kind"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Lab"
+msgstr ""
+
+msgid "Label"
+msgstr "लेबल"
+
+msgid "Labels"
+msgstr "लेबल"
+
+msgid "Landscape"
+msgstr "लैंडस्केप"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Language Options"
+msgstr ""
+
+msgid "Language:"
+msgstr ""
+
+msgid "Large"
+msgstr ""
+
+msgid "Lasso"
+msgstr ""
+
+msgid "Lasso Tool"
+msgstr "लैस्सो टूल"
+
+msgid "Last"
+msgstr "आख़िरी"
+
+msgid "Last commit"
+msgstr "आख़िरी कमिट"
+
+msgid "Later"
+msgstr "बाद में"
+
+msgid "Layer"
+msgstr "लेयर"
+
+msgid "Layers"
+msgstr "लेयर्स"
+
+msgid "Layout"
+msgstr "लेआउट"
+
+msgid "Layout:"
+msgstr ""
+
+msgid "Leading"
+msgstr ""
+
+msgid "Left"
+msgstr "बाएँ"
+
+msgid "Left Diagonal"
+msgstr ""
+
+msgid "Left to Right"
+msgstr ""
+
+msgid "Left:"
+msgstr "बाएँ:"
+
+msgid "Legal"
+msgstr ""
+
+msgid "Length"
+msgstr ""
+
+msgid "Length:"
+msgstr ""
+
+msgid "Lens Flare"
+msgstr ""
+
+msgid "Less"
+msgstr ""
+
+msgid "Letter"
+msgstr ""
+
+msgid "Level"
+msgstr ""
+
+msgid "Level 1"
+msgstr ""
+
+msgid "Level 2"
+msgstr ""
+
+msgid "Level 3"
+msgstr ""
+
+msgid "Level 4"
+msgstr ""
+
+msgid "Levels"
+msgstr ""
+
+msgid "Levels…"
+msgstr "स्तर…"
+
+msgid "Libraries"
+msgstr ""
+
+msgid "Library"
+msgstr ""
+
+msgid "Light"
+msgstr "लाइट"
+
+msgid "Light Blue"
+msgstr "हल्का नीला"
+
+msgid "Light Direction"
+msgstr "लाइट की दिशा"
+
+msgid "Light Gray"
+msgstr "हल्का ग्रे"
+
+msgid "Light gray"
+msgstr "हल्का ग्रे"
+
+msgid "Light Intensity"
+msgstr "लाइट की तीव्रता"
+
+msgid "Light Theme"
+msgstr "लाइट थीम"
+
+msgid "Light Type"
+msgstr "लाइट का प्रकार"
+
+msgid "Lighten"
+msgstr "लाइटन"
+
+msgid "Lighter Color"
+msgstr "लाइटर कलर"
+
+msgid "Lighting"
+msgstr "लाइटिंग"
+
+msgid "Lighting Effects"
+msgstr "लाइटिंग इफ़ेक्ट्स"
+
+msgid "Lightness"
+msgstr "लाइटनेस"
+
+msgid "Line"
+msgstr "रेखा"
+
+msgid "Line delta"
+msgstr "पंक्ति अंतर"
+
+msgid "Line spacing"
+msgstr "पंक्ति अंतराल"
+
+msgid "Linear"
+msgstr "लीनियर"
+
+msgid "Linear Burn"
+msgstr "लीनियर बर्न"
+
+msgid "Linear Gradient"
+msgstr "लीनियर ग्रेडिएंट"
+
+msgid "Linear Light"
+msgstr "लीनियर लाइट"
+
+msgid "Lines"
+msgstr "रेखाएँ"
+
+msgid "Lines +/−"
+msgstr "पंक्तियाँ +/−"
+
+msgid "Lines added"
+msgstr "जोड़ी गई पंक्तियाँ"
+
+msgid "Lines deleted"
+msgstr "हटाई गई पंक्तियाँ"
+
+msgid "Link"
+msgstr "लिंक"
+
+msgid "Links"
+msgstr "लिंक्स"
+
+msgid "List"
+msgstr "सूची"
+
+msgid "List View"
+msgstr "सूची व्यू"
+
+msgid "List view"
+msgstr "सूची व्यू"
+
+msgid "Location"
+msgstr "स्थान"
+
+msgid "Location:"
+msgstr "स्थान:"
+
+msgid "Lock"
+msgstr "लॉक करें"
+
+msgid "Lock Guides"
+msgstr "गाइड्स लॉक करें"
+
+msgid "Lock Slices"
+msgstr "स्लाइस लॉक करें"
+
+msgid "Locked"
+msgstr "लॉक किया गया"
+
+msgid "Long Lines"
+msgstr "लंबी रेखाएँ"
+
+msgid "Long Strokes"
+msgstr "लंबे स्ट्रोक"
+
+msgid "Low"
+msgstr "कम"
+
+msgid "lowercase"
+msgstr "छोटे अक्षर"
+
+msgid "Luminance"
+msgstr "लुमिनेंस"
+
+msgid "Luminosity"
+msgstr "ल्यूमिनोसिटी"
+
+msgid "Magenta"
+msgstr "मैजेंटा"
+
+msgid "Magic Wand Tool"
+msgstr "मैजिक वैंड टूल"
+
+msgid "Magnification"
+msgstr "आवर्धन"
+
+msgid "Margins"
+msgstr "हाशिये"
+
+msgid "Mask"
+msgstr "मास्क"
+
+msgid "Masks"
+msgstr "मास्क्स"
+
+msgid "Matte"
+msgstr "मैट"
+
+msgid "Maximize"
+msgstr "अधिकतम करें"
+
+msgid "Maximum"
+msgstr "अधिकतम"
+
+msgid "Measure"
+msgstr "मापें"
+
+msgid "Median"
+msgstr "मीडियन"
+
+msgid "Medium"
+msgstr "मध्यम"
+
+msgid "Medium Dots"
+msgstr "मध्यम बिंदु"
+
+msgid "Medium Gray"
+msgstr "मध्यम ग्रे"
+
+msgid "Medium Lines"
+msgstr "मध्यम रेखाएँ"
+
+msgid "Merge"
+msgstr "मर्ज करें"
+
+msgid "Merge Cells"
+msgstr "सेल मर्ज करें"
+
+msgid "Merge Layers"
+msgstr "लेयर्स मर्ज करें"
+
+msgid "Merged PRs"
+msgstr "मर्ज किए गए PR"
+
+msgid "Mesh"
+msgstr "मेश"
+
+msgid "Message:"
+msgstr "संदेश:"
+
+msgid "Metadata"
+msgstr "मेटाडेटा"
+
+msgid "Method"
+msgstr "विधि"
+
+msgid "Method:"
+msgstr "विधि:"
+
+msgid "Mezzotint"
+msgstr "मेज़ोटिंट"
+
+msgid "Mezzotint…"
+msgstr "मेज़ोटिंट…"
+
+msgid "Middle"
+msgstr "बीच"
+
+msgid "Midpoint"
+msgstr "मिडपॉइंट"
+
+msgid "Midtones"
+msgstr "मिडटोन्स"
+
+msgid "Millimeters"
+msgstr "मिलीमीटर"
+
+msgid "Minimize"
+msgstr "न्यूनतम करें"
+
+msgid "Minimum"
+msgstr "न्यूनतम"
+
+msgid "Mirror"
+msgstr "मिरर"
+
+msgid "Missing"
+msgstr "गायब"
+
+msgid "Mobile"
+msgstr "मोबाइल"
+
+msgid "Mode"
+msgstr "मोड"
+
+msgid "Mode:"
+msgstr "मोड:"
+
+msgid "Model"
+msgstr "मॉडल"
+
+msgid "Models"
+msgstr "मॉडल"
+
+msgid "Modern"
+msgstr "आधुनिक"
+
+msgid "Modified"
+msgstr "संशोधित"
+
+msgid "Modify"
+msgstr "संशोधित करें"
+
+msgid "Monitor RGB"
+msgstr "मॉनिटर RGB"
+
+msgid "Mono"
+msgstr "मोनो"
+
+msgid "Monochrome"
+msgstr "मोनोक्रोम"
+
+msgid "More"
+msgstr "अधिक"
+
+msgid "Mosaic"
+msgstr "मोज़ेक"
+
+msgid "Mosaic Tiles"
+msgstr "मोज़ेक टाइल्स"
+
+msgid "Motion"
+msgstr "मोशन"
+
+msgid "Move"
+msgstr "स्थानांतरित करें"
+
+msgid "Move Down"
+msgstr "नीचे ले जाएँ"
+
+msgid "Move Panel"
+msgstr "पैनल स्थानांतरित करें"
+
+msgid "Move Up"
+msgstr "ऊपर ले जाएँ"
+
+msgid "Multiply"
+msgstr "मल्टीप्लाई"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Name (A–Z)"
+msgstr "नाम (A–Z)"
+
+msgid "Name:"
+msgstr "नाम:"
+
+msgid "Navigation"
+msgstr "नेविगेशन"
+
+msgid "Navigator"
+msgstr "नेविगेटर"
+
+msgid "Neon Glow"
+msgstr "नियॉन चमक"
+
+msgid "Never"
+msgstr "कभी नहीं"
+
+msgid "New"
+msgstr "नया"
+
+msgid "New Document"
+msgstr "नया दस्तावेज़"
+
+msgid "New document"
+msgstr "नया दस्तावेज़"
+
+msgid "New from Template"
+msgstr "टेम्पलेट से नया"
+
+msgid "New Group"
+msgstr "नया ग्रुप"
+
+msgid "New Guide"
+msgstr "नया गाइड"
+
+msgid "New Layer"
+msgstr "नई लेयर"
+
+msgid "New Layer…"
+msgstr "नई लेयर…"
+
+msgid "New Style…"
+msgstr "नई शैली…"
+
+msgid "New Swatch…"
+msgstr "नया स्वॉच…"
+
+msgid "New Window"
+msgstr "नई विंडो"
+
+msgid "New Workspace"
+msgstr "नया कार्यस्थान"
+
+msgid "New Workspace…"
+msgstr "नया कार्यस्थान…"
+
+msgid "New…"
+msgstr "नया…"
+
+msgid "Next"
+msgstr "अगला"
+
+msgid "Next Appearance Mode"
+msgstr "अगला अपीयरेंस मोड"
+
+msgid "Next Change"
+msgstr "अगला बदलाव"
+
+msgid "Next Page"
+msgstr "अगला पृष्ठ"
+
+msgid "Next page"
+msgstr "अगला पृष्ठ"
+
+msgid "No"
+msgstr "नहीं"
+
+msgid "No Color"
+msgstr "कोई रंग नहीं"
+
+msgid "No Dither"
+msgstr "कोई डिदर नहीं"
+
+msgid "No Document"
+msgstr "कोई दस्तावेज़ नहीं"
+
+msgid "No document"
+msgstr "कोई दस्तावेज़ नहीं"
+
+msgid "No document open"
+msgstr "कोई दस्तावेज़ खुला नहीं है"
+
+msgid "No limit"
+msgstr "कोई सीमा नहीं"
+
+msgid "No matches."
+msgstr "कोई मिलान नहीं।"
+
+msgid "No matching commands"
+msgstr "कोई मेल खाती कमांड नहीं"
+
+msgid "No recent files"
+msgstr "कोई हाल की फ़ाइल नहीं"
+
+msgid "No results"
+msgstr "कोई परिणाम नहीं"
+
+msgid "No Selection"
+msgstr "कोई चयन नहीं"
+
+msgid "No selection"
+msgstr "कोई चयन नहीं"
+
+msgid "Noise"
+msgstr "नॉइज़"
+
+msgid "Nonbreaking Space"
+msgstr "नॉन-ब्रेकिंग स्पेस"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "Normal"
+msgstr "सामान्य"
+
+msgid "Not available"
+msgstr "उपलब्ध नहीं"
+
+msgid "NTSC Colors"
+msgstr "NTSC रंग"
+
+msgid "Number"
+msgstr "संख्या"
+
+msgid "Object"
+msgstr "ऑब्जेक्ट"
+
+msgid "Octagon"
+msgstr "अष्टभुज"
+
+msgid "Odd Fields"
+msgstr "विषम फ़ील्ड"
+
+msgid "Odd pages only"
+msgstr "केवल विषम पृष्ठ"
+
+msgid "Off"
+msgstr "बंद"
+
+msgid "Offline"
+msgstr "ऑफ़लाइन"
+
+msgid "Offset"
+msgstr "ऑफ़सेट"
+
+msgid "Offset:"
+msgstr "ऑफ़सेट:"
+
+msgid "OK"
+msgstr "ठीक है"
+
+msgid "Omit"
+msgstr "छोड़ें"
+
+msgid "On"
+msgstr "चालू"
+
+msgid "Only Web Colors"
+msgstr "केवल वेब रंग"
+
+msgid "Opacity"
+msgstr "ओपेसिटी"
+
+msgid "Opacity:"
+msgstr "ओपेसिटी:"
+
+msgid "Open"
+msgstr "खोलें"
+
+msgid "Open link"
+msgstr "लिंक खोलें"
+
+msgid "Open Recent"
+msgstr "हाल ही में खोले गए"
+
+msgid "OpenType"
+msgstr ""
+
+msgid "Open…"
+msgstr "खोलें…"
+
+msgid "Optimized"
+msgstr "ऑप्टिमाइज़्ड"
+
+msgid "Options"
+msgstr "विकल्प"
+
+msgid "Options…"
+msgstr "विकल्प…"
+
+msgid "Orange"
+msgstr "नारंगी"
+
+msgid "Ordinals"
+msgstr "ऑर्डिनल्स"
+
+msgid "Orientation"
+msgstr "अभिविन्यास"
+
+msgid "Orientation:"
+msgstr "अभिविन्यास:"
+
+msgid "Original"
+msgstr "मूल"
+
+msgid "Other"
+msgstr "अन्य"
+
+msgid "Outer Glow…"
+msgstr "बाहरी चमक…"
+
+msgid "Outline"
+msgstr "रूपरेखा"
+
+msgid "Output"
+msgstr "आउटपुट"
+
+msgid "Output:"
+msgstr "आउटपुट:"
+
+msgid "Outside"
+msgstr "बाहर"
+
+msgid "Oval"
+msgstr "अंडाकार"
+
+msgid "Overlap:"
+msgstr "ओवरलैप:"
+
+msgid "Overlay"
+msgstr "ओवरले"
+
+msgid "Package…"
+msgstr "पैकेज…"
+
+msgid "Page"
+msgstr "पृष्ठ"
+
+msgid "Page {page} of {pages}"
+msgstr "{pages} में से पृष्ठ {page}"
+
+msgid "Pages"
+msgstr "पृष्ठ"
+
+msgid "Painting"
+msgstr "पेंटिंग"
+
+msgid "Panel"
+msgstr "पैनल"
+
+msgid "Panel menu"
+msgstr "पैनल मेनू"
+
+msgid "Panel Options…"
+msgstr "पैनल विकल्प…"
+
+msgid "Panels"
+msgstr "पैनल"
+
+msgid "Paper"
+msgstr "पेपर"
+
+msgid "Paragraph"
+msgstr "पैराग्राफ़"
+
+msgid "Paragraph Styles"
+msgstr "पैराग्राफ़ शैलियाँ"
+
+msgid "Password"
+msgstr "पासवर्ड"
+
+msgid "Paste"
+msgstr "पेस्ट करें"
+
+msgid "Paste Special"
+msgstr "विशेष रूप में पेस्ट करें"
+
+msgid "Patchwork"
+msgstr "पैचवर्क"
+
+msgid "Path"
+msgstr "पाथ"
+
+msgid "Path:"
+msgstr "पाथ:"
+
+msgid "Paths"
+msgstr "पाथ्स"
+
+msgid "Pattern"
+msgstr "पैटर्न"
+
+msgid "Pattern Type"
+msgstr "पैटर्न का प्रकार"
+
+msgid "Pause"
+msgstr "पॉज़ करें"
+
+msgid "Pen"
+msgstr "पेन"
+
+msgid "Pen Tool"
+msgstr "पेन टूल"
+
+msgid "Pencil"
+msgstr "पेंसिल"
+
+msgid "Pencil Tool"
+msgstr "पेंसिल टूल"
+
+msgid "Pentagon"
+msgstr "पंचभुज"
+
+msgid "Percent"
+msgstr "प्रतिशत"
+
+msgid "Percentage"
+msgstr "प्रतिशत"
+
+msgid "Performance"
+msgstr "परफ़ॉर्मेंस"
+
+msgid "Perimeter"
+msgstr "परिमाप"
+
+msgid "Perspective"
+msgstr "परिप्रेक्ष्य"
+
+msgid "Photo"
+msgstr "फ़ोटो"
+
+msgid "Photocopy"
+msgstr "फ़ोटोकॉपी"
+
+msgid "Picas"
+msgstr "पाइका"
+
+msgid "Pin Light"
+msgstr "पिन लाइट"
+
+msgid "Pink"
+msgstr "गुलाबी"
+
+msgid "Pixel"
+msgstr "पिक्सेल"
+
+msgid "Pixelate"
+msgstr "पिक्सेलेट"
+
+msgid "Pixels"
+msgstr "पिक्सेल"
+
+msgid "Play"
+msgstr "चलाएँ"
+
+msgid "Plug-ins"
+msgstr "प्लग-इन"
+
+msgid "Point"
+msgstr "पॉइंट"
+
+msgid "Pointillize"
+msgstr "पॉइंटिलाइज़"
+
+msgid "Pointillize…"
+msgstr "पॉइंटिलाइज़…"
+
+msgid "Points"
+msgstr "पॉइंट्स"
+
+msgid "Polygon"
+msgstr "बहुभुज"
+
+msgid "Polygon Tool"
+msgstr "पॉलीगोन टूल"
+
+msgid "Polyline"
+msgstr "पॉलीलाइन"
+
+msgid "Portrait"
+msgstr "पोर्ट्रेट"
+
+msgid "Portuguese"
+msgstr "पुर्तगाली"
+
+msgid "Position"
+msgstr "स्थिति"
+
+msgid "Position:"
+msgstr "स्थिति:"
+
+msgid "Postcard"
+msgstr "पोस्टकार्ड"
+
+msgid "Poster"
+msgstr "पोस्टर"
+
+msgid "Poster Edges"
+msgstr "पोस्टर एजेस"
+
+msgid "Posterization"
+msgstr "पोस्टराइज़ेशन"
+
+msgid "Posterize"
+msgstr "पोस्टराइज़"
+
+msgid "Preferences"
+msgstr "प्राथमिकताएँ"
+
+msgid "Preferences…"
+msgstr "प्राथमिकताएँ…"
+
+msgid "Prefix"
+msgstr "प्रीफ़िक्स"
+
+msgid "Preserve"
+msgstr "सुरक्षित रखें"
+
+msgid "Preserve Luminosity"
+msgstr "ल्यूमिनोसिटी सुरक्षित रखें"
+
+msgid "Preset"
+msgstr "प्रीसेट"
+
+msgid "Preset Manager"
+msgstr "प्रीसेट मैनेजर"
+
+msgid "Preset:"
+msgstr "प्रीसेट:"
+
+msgid "Presets"
+msgstr "प्रीसेट्स"
+
+msgid "Presets:"
+msgstr "प्रीसेट्स:"
+
+msgid "Press keys…"
+msgstr "कुंजियाँ दबाएँ…"
+
+msgid "Pressure"
+msgstr "दबाव"
+
+msgid "Preview"
+msgstr "प्रीव्यू"
+
+msgid "Previous"
+msgstr "पिछला"
+
+msgid "Previous Change"
+msgstr "पिछला बदलाव"
+
+msgid "Previous Page"
+msgstr "पिछला पृष्ठ"
+
+msgid "Previous page"
+msgstr "पिछला पृष्ठ"
+
+msgid "Print"
+msgstr "प्रिंट करें"
+
+msgid "Printer"
+msgstr "प्रिंटर"
+
+msgid "Printer:"
+msgstr "प्रिंटर:"
+
+msgid "Printing"
+msgstr "प्रिंटिंग"
+
+msgid "Print…"
+msgstr "प्रिंट करें…"
+
+msgid "Profile"
+msgstr "प्रोफ़ाइल"
+
+msgid "Progressive"
+msgstr "प्रोग्रेसिव"
+
+msgid "Proof Setup"
+msgstr "प्रूफ़ सेटअप"
+
+msgid "Properties"
+msgstr "गुण"
+
+msgid "Protect"
+msgstr "सुरक्षित करें"
+
+msgid "PRs"
+msgstr "PR"
+
+msgid "Public Domain"
+msgstr "पब्लिक डोमेन"
+
+msgid "Punctuation"
+msgstr "विराम चिह्न"
+
+msgid "Purple"
+msgstr "बैंगनी"
+
+msgid "Pyramid"
+msgstr "पिरामिड"
+
+msgid "Quality"
+msgstr "गुणवत्ता"
+
+msgid "Quick Actions"
+msgstr "क्विक एक्शन्स"
+
+msgid "Radial"
+msgstr "रेडियल"
+
+msgid "Radial Blur"
+msgstr "रेडियल ब्लर"
+
+msgid "Radial Blur…"
+msgstr "रेडियल ब्लर…"
+
+msgid "Radial Gradient"
+msgstr "रेडियल ग्रेडिएंट"
+
+msgid "Radius"
+msgstr "त्रिज्या"
+
+msgid "Radius:"
+msgstr "त्रिज्या:"
+
+msgid "Random"
+msgstr "रैंडम"
+
+msgid "Range"
+msgstr "रेंज"
+
+msgid "Range:"
+msgstr "रेंज:"
+
+msgid "Rasterize"
+msgstr "रास्टराइज़ करें"
+
+msgid "Ratio"
+msgstr "अनुपात"
+
+msgid "Rays"
+msgstr "किरणें"
+
+msgid "Ready"
+msgstr "तैयार"
+
+msgid "Real name"
+msgstr "असली नाम"
+
+msgid "Recent"
+msgstr "हाल की फ़ाइलें"
+
+msgid "Recent Colors"
+msgstr "हाल के रंग"
+
+msgid "Recent Files"
+msgstr "हाल की फ़ाइलें"
+
+msgid "Recover"
+msgstr "पुनर्प्राप्त करें"
+
+msgid "Rectangle"
+msgstr "आयत"
+
+msgid "Rectangle Tool"
+msgstr "रेक्टेंगल टूल"
+
+msgid "Rectangular"
+msgstr "आयताकार"
+
+msgid "Red"
+msgstr "लाल"
+
+msgid "Redo"
+msgstr "फिर से करें"
+
+msgid "Reduce Noise"
+msgstr "नॉइज़ कम करें"
+
+msgid "Refine"
+msgstr "रिफ़ाइन करें"
+
+msgid "Reflected"
+msgstr "रिफ़्लेक्टेड"
+
+msgid "Refresh"
+msgstr "ताज़ा करें"
+
+msgid "Regular"
+msgstr "रेगुलर"
+
+msgid "Relative"
+msgstr "सापेक्ष"
+
+msgid "Relative Colorimetric"
+msgstr "रिलेटिव कलरीमेट्रिक"
+
+msgid "Relaxed"
+msgstr "आरामदायक"
+
+msgid "Relief"
+msgstr "रिलीफ़"
+
+msgid "Reload"
+msgstr "दोबारा लोड करें"
+
+msgid "Remove"
+msgstr "हटाएँ"
+
+msgid "Remove Background"
+msgstr "पृष्ठभूमि हटाएँ"
+
+msgid "Remove from favorites"
+msgstr "पसंदीदा से हटाएँ"
+
+msgid "Rename"
+msgstr "नाम बदलें"
+
+msgid "Rename Group…"
+msgstr "ग्रुप का नाम बदलें…"
+
+msgid "Rename Style"
+msgstr "शैली का नाम बदलें"
+
+msgid "Rename…"
+msgstr "नाम बदलें…"
+
+msgid "Repeat"
+msgstr "दोहराएँ"
+
+msgid "Replace"
+msgstr "बदलें"
+
+msgid "Replace:"
+msgstr "बदलें:"
+
+msgid "Reply"
+msgstr "जवाब दें"
+
+msgid "Report"
+msgstr "रिपोर्ट"
+
+msgid "Report an Issue…"
+msgstr "समस्या की रिपोर्ट करें…"
+
+msgid "Reselect"
+msgstr "पुनः चयन करें"
+
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgid "Reset Preferences"
+msgstr "प्राथमिकताएँ रीसेट करें"
+
+msgid "Reset…"
+msgstr "रीसेट करें…"
+
+msgid "Resize panel window"
+msgstr "पैनल विंडो का आकार बदलें"
+
+msgid "Resize panels"
+msgstr "पैनल का आकार बदलें"
+
+msgid "Resolution"
+msgstr "रेज़ोल्यूशन"
+
+msgid "Resolution:"
+msgstr "रिज़ॉल्यूशन:"
+
+msgid "Restore"
+msgstr "पुनर्स्थापित करें"
+
+msgid "Result"
+msgstr "परिणाम"
+
+msgid "Resume"
+msgstr "फिर से शुरू करें"
+
+msgid "Reveal in Finder"
+msgstr "Finder में दिखाएँ"
+
+msgid "Reverse"
+msgstr "उल्टा करें"
+
+msgid "Reverse the order"
+msgstr "क्रम उल्टा करें"
+
+msgid "Revert"
+msgstr "मूल स्थिति में लाएं"
+
+msgid "Review"
+msgstr "समीक्षा"
+
+msgid "RGB"
+msgstr ""
+
+msgid "RGB Color"
+msgstr "RGB रंग"
+
+msgid "RGB:"
+msgstr ""
+
+msgid "Right"
+msgstr "दाएँ"
+
+msgid "Right Diagonal"
+msgstr "दायाँ तिरछा"
+
+msgid "Right:"
+msgstr "दाएँ:"
+
+msgid "Rotate"
+msgstr "घुमाएँ"
+
+msgid "Rotate:"
+msgstr "घुमाएँ:"
+
+msgid "Rotation"
+msgstr "घुमाव"
+
+msgid "Rotation:"
+msgstr "घुमाव:"
+
+msgid "Rounded Rectangle"
+msgstr "गोल कोनों वाला आयत"
+
+msgid "Roundness"
+msgstr "राउंडनेस"
+
+msgid "Roundness:"
+msgstr "राउंडनेस:"
+
+msgid "Rows"
+msgstr "पंक्तियाँ"
+
+msgid "Ruler"
+msgstr "रूलर"
+
+msgid "Rulers"
+msgstr "रूलर्स"
+
+msgid "Rulers & Grids"
+msgstr "रूलर्स और ग्रिड"
+
+msgid "Russian"
+msgstr "रूसी"
+
+msgid "Sample Size"
+msgstr "सैंपल साइज़"
+
+msgid "Sandstone"
+msgstr "सैंडस्टोन"
+
+msgid "Saturation"
+msgstr "सैचुरेशन"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Save a Copy"
+msgstr "एक प्रति सहेजें"
+
+msgid "Save a Copy…"
+msgstr "एक प्रति सहेजें…"
+
+msgid "Save As"
+msgstr "इस रूप में सहेजें"
+
+msgid "Save as PDF"
+msgstr "पीडीएफ़ के रूप में सहेजें"
+
+msgid "Save as Template"
+msgstr "टेम्पलेट के रूप में सहेजें"
+
+msgid "Save as Template…"
+msgstr "टेम्पलेट के रूप में सहेजें…"
+
+msgid "Save As…"
+msgstr "इस रूप में सहेजें…"
+
+msgid "Save Preset…"
+msgstr "प्रीसेट सहेजें…"
+
+msgid "Save Selection"
+msgstr "चयन सहेजें"
+
+msgid "Save Selection…"
+msgstr "चयन सहेजें…"
+
+msgid "Saved"
+msgstr "सहेजा गया"
+
+msgid "Save…"
+msgstr "सहेजें…"
+
+msgid "Scale"
+msgstr ""
+
+msgid "Scale:"
+msgstr "स्केल:"
+
+msgid "Scaling"
+msgstr "स्केलिंग"
+
+msgid "Scratch Disks"
+msgstr "स्क्रैच डिस्क"
+
+msgid "Scratch Disks…"
+msgstr "स्क्रैच डिस्क…"
+
+msgid "Screen"
+msgstr "स्क्रीन"
+
+msgid "Screen Mode"
+msgstr "स्क्रीन मोड"
+
+msgid "Scripts"
+msgstr "स्क्रिप्ट"
+
+msgid "Search"
+msgstr "खोज"
+
+msgid "Security"
+msgstr "सुरक्षा"
+
+msgid "Segments"
+msgstr "सेगमेंट"
+
+msgid "Select"
+msgstr ""
+
+msgid "Select All"
+msgstr "सभी चुनें"
+
+msgid "Select Objects"
+msgstr "ऑब्जेक्ट्स चुनें"
+
+msgid "Select:"
+msgstr "चुनें:"
+
+msgid "Selected pages"
+msgstr "चयनित पृष्ठ"
+
+msgid "Selection"
+msgstr "चयन"
+
+msgid "Selection Tool"
+msgstr "चयन टूल"
+
+msgid "Selective"
+msgstr "सेलेक्टिव"
+
+msgid "Send Backward"
+msgstr "पीछे भेजें"
+
+msgid "Send to Back"
+msgstr "सबसे पीछे भेजें"
+
+msgid "Sensitivity"
+msgstr "संवेदनशीलता"
+
+msgid "Sent to {printer}"
+msgstr "{printer} को भेजा गया"
+
+msgid "Services"
+msgstr "सेवाएँ"
+
+msgid "Set"
+msgstr "सेट"
+
+msgid "Set as Default"
+msgstr "डिफ़ॉल्ट के रूप में सेट करें"
+
+msgid "Set:"
+msgstr "सेट:"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "Settings:"
+msgstr "सेटिंग्स:"
+
+msgid "Settings…"
+msgstr "सेटिंग्स…"
+
+msgid "Shadow"
+msgstr "शेडो"
+
+msgid "Shadows"
+msgstr "शेडोज़"
+
+msgid "Shape"
+msgstr "आकृति"
+
+msgid "Shape Effects"
+msgstr "आकृति इफ़ेक्ट्स"
+
+msgid "Shape:"
+msgstr "आकृति:"
+
+msgid "Shapes"
+msgstr "आकृतियाँ"
+
+msgid "Share"
+msgstr "शेयर करें"
+
+msgid "Sharpen"
+msgstr "शार्प करें"
+
+msgid "Sharpness"
+msgstr "शार्पनेस"
+
+msgid "Shift"
+msgstr ""
+
+msgid "Short Lines"
+msgstr "छोटी रेखाएँ"
+
+msgid "Short Strokes"
+msgstr "छोटे स्ट्रोक"
+
+msgid "Shortcut"
+msgstr "शॉर्टकट"
+
+msgid "Shortcuts"
+msgstr "शॉर्टकट्स"
+
+msgid "Show"
+msgstr "दिखाएँ"
+
+msgid "Show All"
+msgstr "सभी दिखाएं"
+
+msgid "Show Grid"
+msgstr "ग्रिड दिखाएँ"
+
+msgid "Show Guides"
+msgstr "गाइड्स दिखाएँ"
+
+msgid "Show in Folder"
+msgstr "फ़ोल्डर में दिखाएँ"
+
+msgid "Show Mask"
+msgstr "मास्क दिखाएँ"
+
+msgid "Show Mesh"
+msgstr "मेश दिखाएँ"
+
+msgid "Show Rulers"
+msgstr "रूलर्स दिखाएँ"
+
+msgid "Show rulers"
+msgstr "रूलर्स दिखाएँ"
+
+msgid "Show Tool Tips"
+msgstr "टूल टिप्स दिखाएँ"
+
+msgid "Show:"
+msgstr "दिखाएँ:"
+
+msgid "Sides:"
+msgstr "भुजाएँ:"
+
+msgid "Simplify"
+msgstr "सरल करें"
+
+msgid "Size"
+msgstr "आकार"
+
+msgid "Size:"
+msgstr "साइज़:"
+
+msgid "Sketch"
+msgstr "स्केच"
+
+msgid "Skew"
+msgstr "तिरछा करें"
+
+msgid "Slice"
+msgstr "स्लाइस"
+
+msgid "Slice Options"
+msgstr "स्लाइस विकल्प"
+
+msgid "Slice Options…"
+msgstr "स्लाइस विकल्प…"
+
+msgid "Slice Tool"
+msgstr "स्लाइस टूल"
+
+msgid "Slices"
+msgstr "स्लाइस"
+
+msgid "Small"
+msgstr "छोटा"
+
+msgid "Small Caps"
+msgstr "स्मॉल कैप्स"
+
+msgid "Smart Blur"
+msgstr "स्मार्ट ब्लर"
+
+msgid "Smart Blur…"
+msgstr "स्मार्ट ब्लर…"
+
+msgid "Smart Guides"
+msgstr "स्मार्ट गाइड्स"
+
+msgid "Smart quotes"
+msgstr "स्मार्ट उद्धरण चिह्न"
+
+msgid "Smoothness"
+msgstr "स्मूदनेस"
+
+msgid "Snap to Grid"
+msgstr "ग्रिड पर स्नैप करें"
+
+msgid "Soft"
+msgstr "मुलायम"
+
+msgid "Soft Light"
+msgstr "सॉफ़्ट लाइट"
+
+msgid "Soften"
+msgstr "सॉफ़्ट करें"
+
+msgid "Softness"
+msgstr "सॉफ़्टनेस"
+
+msgid "Solarize"
+msgstr "सोलराइज़"
+
+msgid "Sort"
+msgstr "क्रमबद्ध करें"
+
+msgid "Sort by"
+msgstr "इसके अनुसार क्रमबद्ध करें"
+
+msgid "Source"
+msgstr "स्रोत"
+
+msgid "Source code on GitHub"
+msgstr "GitHub पर सोर्स कोड"
+
+msgid "Spaces"
+msgstr "स्पेस"
+
+msgid "Spacing"
+msgstr "स्पेसिंग"
+
+msgid "Spacing:"
+msgstr "स्पेसिंग:"
+
+msgid "Spanish"
+msgstr "स्पेनिश"
+
+msgid "Spatter"
+msgstr "स्पैटर"
+
+msgid "Special"
+msgstr "विशेष"
+
+msgid "Speckle"
+msgstr "स्पेकल"
+
+msgid "Speed"
+msgstr "गति"
+
+msgid "Spelling"
+msgstr "वर्तनी"
+
+msgid "Spherize"
+msgstr "स्फ़ेराइज़"
+
+msgid "Split"
+msgstr "विभाजित करें"
+
+msgid "Spot Color"
+msgstr "स्पॉट रंग"
+
+msgid "Spray Radius"
+msgstr "स्प्रे त्रिज्या"
+
+msgid "Square"
+msgstr "वर्ग"
+
+msgid "Square Size"
+msgstr "वर्ग का आकार"
+
+msgid "sRGB IEC61966-2.1"
+msgstr ""
+
+msgid "Stacked"
+msgstr "स्टैक्ड"
+
+msgid "Stained Glass"
+msgstr "स्टेन्ड ग्लास"
+
+msgid "Stamp"
+msgstr "स्टाम्प"
+
+msgid "Standard"
+msgstr "मानक"
+
+msgid "Standard Ligatures"
+msgstr "मानक लिगेचर"
+
+msgid "Star"
+msgstr "तारा"
+
+msgid "Start at:"
+msgstr "शुरुआत:"
+
+msgid "Statistics"
+msgstr "आँकड़े"
+
+msgid "Status"
+msgstr "स्थिति"
+
+msgid "Status Bar"
+msgstr "स्टेटस बार"
+
+msgid "Stippled"
+msgstr "स्टिपल्ड"
+
+msgid "Stop"
+msgstr "रोकें"
+
+msgid "Strength"
+msgstr "शक्ति"
+
+msgid "Stretch"
+msgstr "खींचें"
+
+msgid "Strikethrough"
+msgstr "स्ट्राइकथ्रू"
+
+msgid "Stroke"
+msgstr "स्ट्रोक"
+
+msgid "Stroke Color"
+msgstr "स्ट्रोक रंग"
+
+msgid "Stroke Length"
+msgstr "स्ट्रोक लंबाई"
+
+msgid "Stroke Options"
+msgstr "स्ट्रोक विकल्प"
+
+msgid "Stroke:"
+msgstr "स्ट्रोक:"
+
+msgid "Studio"
+msgstr "स्टूडियो"
+
+msgid "Style"
+msgstr "शैली"
+
+msgid "Style:"
+msgstr "शैली:"
+
+msgid "Styles"
+msgstr "शैलियाँ"
+
+msgid "Stylize"
+msgstr "शैलीबद्ध करें"
+
+msgid "Subdivisions"
+msgstr "उपविभाजन"
+
+msgid "Subject"
+msgstr "विषय"
+
+msgid "Subscript"
+msgstr "सबस्क्रिप्ट"
+
+msgid "Subset"
+msgstr "उपसमुच्चय"
+
+msgid "Subtitle"
+msgstr "उपशीर्षक"
+
+msgid "Subtract"
+msgstr "घटाएँ"
+
+msgid "Sumi-e"
+msgstr "सुमी-ए"
+
+msgid "Summary"
+msgstr "सारांश"
+
+msgid "Superscript"
+msgstr "सुपरस्क्रिप्ट"
+
+msgid "Swatches"
+msgstr "स्वॉचेस"
+
+msgid "Symbol"
+msgstr "प्रतीक"
+
+msgid "Symbols"
+msgstr "प्रतीक"
+
+msgid "Sync with system"
+msgstr "सिस्टम के साथ सिंक करें"
+
+msgid "System"
+msgstr "सिस्टम"
+
+msgid "Tab"
+msgstr "टैब"
+
+msgid "Table"
+msgstr "तालिका"
+
+msgid "Table style"
+msgstr "तालिका शैली"
+
+msgid "Tables"
+msgstr "तालिकाएँ"
+
+msgid "Tabloid"
+msgstr "टैब्लॉइड"
+
+msgid "Tabs"
+msgstr "टैब"
+
+msgid "Taper"
+msgstr "टेपर"
+
+msgid "Target"
+msgstr "लक्ष्य"
+
+msgid "Target:"
+msgstr "लक्ष्य:"
+
+msgid "Temperature"
+msgstr "तापमान"
+
+msgid "Templates"
+msgstr "टेम्पलेट्स"
+
+msgid "Text"
+msgstr "टेक्स्ट"
+
+msgid "Text color"
+msgstr "टेक्स्ट रंग"
+
+msgid "Text:"
+msgstr "टेक्स्ट:"
+
+msgid "Texture"
+msgstr "टेक्सचर"
+
+msgid "The passwords don't match."
+msgstr "पासवर्ड मेल नहीं खाते।"
+
+msgid "Theme"
+msgstr "थीम"
+
+msgid "Thickness"
+msgstr "मोटाई"
+
+msgid "This document has no bookmarks."
+msgstr "इस दस्तावेज़ में कोई बुकमार्क नहीं है।"
+
+msgid "Threshold"
+msgstr "थ्रेशोल्ड"
+
+msgid "Thumbnails"
+msgstr "थंबनेल"
+
+msgid "Tile"
+msgstr "टाइल"
+
+msgid "Tile Size"
+msgstr "टाइल आकार"
+
+msgid "Tilt"
+msgstr "झुकाव"
+
+msgid "Time"
+msgstr "समय"
+
+msgid "Timecode"
+msgstr "टाइमकोड"
+
+msgid "Timeline"
+msgstr "टाइमलाइन"
+
+msgid "Tint"
+msgstr "टिंट"
+
+msgid "Tint Color"
+msgstr "टिंट रंग"
+
+msgid "Title"
+msgstr "शीर्षक"
+
+msgid "To"
+msgstr "तक"
+
+msgid "Tolerance"
+msgstr "टॉलरेंस"
+
+msgid "Tolerance:"
+msgstr "टॉलरेंस:"
+
+msgid "Tool"
+msgstr "टूल"
+
+msgid "Toolbars"
+msgstr "टूलबार"
+
+msgid "Tools"
+msgstr "टूल्स"
+
+msgid "Top"
+msgstr "ऊपर"
+
+msgid "Top Left"
+msgstr "ऊपर बाएँ"
+
+msgid "Top Right"
+msgstr "ऊपर दाएँ"
+
+msgid "Top:"
+msgstr "ऊपर:"
+
+msgid "Total"
+msgstr "कुल"
+
+msgid "Total:"
+msgstr "कुल:"
+
+msgid "Tracking"
+msgstr "ट्रैकिंग"
+
+msgid "Transform"
+msgstr "रूपांतरण करें"
+
+msgid "Translate"
+msgstr "अनुवाद करें"
+
+msgid "Transparency"
+msgstr "पारदर्शिता"
+
+msgid "Transparent"
+msgstr "पारदर्शी"
+
+msgid "Trap…"
+msgstr "ट्रैप…"
+
+msgid "Triangle"
+msgstr "त्रिभुज"
+
+msgid "Turbulent"
+msgstr "टर्बुलेंट"
+
+msgid "Twirl"
+msgstr "ट्वर्ल"
+
+msgid "Twist"
+msgstr "ट्विस्ट"
+
+msgid "Type"
+msgstr ""
+
+msgid "Type Tool"
+msgstr "टाइप टूल"
+
+msgid "Type:"
+msgstr ""
+
+msgid "Typewriter"
+msgstr "टाइपराइटर"
+
+msgid "Type…"
+msgstr ""
+
+msgid "Typing"
+msgstr "टाइपिंग"
+
+msgid "Underline"
+msgstr "अधोरेखन"
+
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgid "Undo {action}"
+msgstr "{action} पूर्ववत करें"
+
+msgid "Ungroup"
+msgstr "समूहीकरण रद्द करें"
+
+msgid "Uniform"
+msgstr "एकसमान"
+
+msgid "Union"
+msgstr "यूनियन"
+
+msgid "Units"
+msgstr "इकाइयाँ"
+
+msgid "Unknown"
+msgstr "अज्ञात"
+
+msgid "Unlock"
+msgstr "अनलॉक करें"
+
+msgid "Unsaved changes"
+msgstr "न सहेजे गए बदलाव"
+
+msgid "Unsharp Mask"
+msgstr "अनशार्प मास्क"
+
+msgid "Untitled"
+msgstr "बिना शीर्षक"
+
+msgid "Up"
+msgstr "ऊपर"
+
+msgid "Update"
+msgstr "अपडेट करें"
+
+msgid "Updates"
+msgstr "अपडेट्स"
+
+msgid "UPPERCASE"
+msgstr "बड़े अक्षर"
+
+msgid "Use Default"
+msgstr "डिफ़ॉल्ट का उपयोग करें"
+
+msgid "User"
+msgstr "उपयोगकर्ता"
+
+msgid "Username"
+msgstr "उपयोगकर्ता नाम"
+
+msgid "Value"
+msgstr "मान"
+
+msgid "Value:"
+msgstr "मान:"
+
+msgid "Variables"
+msgstr "वेरिएबल्स"
+
+msgid "Version"
+msgstr "संस्करण"
+
+msgid "Version {version}"
+msgstr "संस्करण {version}"
+
+msgid "Vertical"
+msgstr "ऊर्ध्वाधर"
+
+msgid "Vertical Alignment"
+msgstr "ऊर्ध्वाधर संरेखण"
+
+msgid "Vertical Type Tool"
+msgstr "वर्टिकल टाइप टूल"
+
+msgid "Vertically"
+msgstr "ऊर्ध्वाधर रूप से"
+
+msgid "Very High"
+msgstr "बहुत उच्च"
+
+msgid "Vibrance"
+msgstr "वाइब्रेंस"
+
+msgid "Video"
+msgstr "वीडियो"
+
+msgid "View"
+msgstr "व्यू"
+
+msgid "Violet"
+msgstr "जामुनी"
+
+msgid "Visibility"
+msgstr "दृश्यता"
+
+msgid "Vivid Light"
+msgstr "विविड लाइट"
+
+msgid "Voice"
+msgstr "आवाज़"
+
+msgid "W:"
+msgstr ""
+
+msgid "Warning"
+msgstr "चेतावनी"
+
+msgid "Warnings"
+msgstr "चेतावनियाँ"
+
+msgid "Warp"
+msgstr "मोड़ें"
+
+msgid "Watermark"
+msgstr "वॉटरमार्क"
+
+msgid "Wave"
+msgstr "वेव"
+
+msgid "Wave…"
+msgstr "वेव…"
+
+msgid "Web"
+msgstr "वेब"
+
+msgid "Website"
+msgstr "वेबसाइट"
+
+msgid "Weight"
+msgstr "वज़न"
+
+msgid "Wet"
+msgstr "गीला"
+
+msgid "White"
+msgstr "सफ़ेद"
+
+msgid "White Intensity"
+msgstr "सफ़ेद की तीव्रता"
+
+msgid "White Is High"
+msgstr "सफ़ेद को उच्च मानें"
+
+msgid "Whites"
+msgstr "व्हाइट्स"
+
+msgid "Width"
+msgstr "चौड़ाई"
+
+msgid "Width and Height"
+msgstr "चौड़ाई और ऊँचाई"
+
+msgid "Width:"
+msgstr "चौड़ाई:"
+
+msgid "Window"
+msgstr "विंडो"
+
+msgid "Windows"
+msgstr "विंडोज़"
+
+msgid "Words"
+msgstr "शब्द"
+
+msgid "Working CMYK"
+msgstr "वर्किंग CMYK"
+
+msgid "Workspace"
+msgstr "कार्यस्थान"
+
+msgid "Workspaces"
+msgstr "कार्यस्थान"
+
+msgid "X"
+msgstr ""
+
+msgid "Y"
+msgstr ""
+
+msgid "Yellow"
+msgstr "पीला"
+
+msgid "Yes"
+msgstr "हाँ"
+
+msgid "yesterday"
+msgstr "बीता कल"
+
+msgid "Your changes will be lost if you don't save them."
+msgstr "यदि आप बदलाव सहेजते नहीं, तो वे खो जाएँगे।"
+
+msgid "Zoom"
+msgstr "ज़ूम"
+
+msgid "Zoom In"
+msgstr "ज़ूम इन"
+
+msgid "Zoom in"
+msgstr "ज़ूम इन करें"
+
+msgid "Zoom Out"
+msgstr "ज़ूम आउट"
+
+msgid "Zoom out"
+msgstr "ज़ूम आउट करें"
+
+msgid "Zoom Tool"
+msgstr "ज़ूम टूल"
+
+msgctxt "unit"
+msgid "{n} B"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} बाइट"
+msgstr[1] "{n} बाइट"
+
+msgctxt "@plural"
+msgid "{n} commit"
+msgid_plural "{n} commits"
+msgstr[0] "{n} कमिट"
+msgstr[1] "{n} कमिट"
+
+msgid "{n} files"
+msgstr "{n} फ़ाइलें"
+
+msgctxt "unit"
+msgid "{n} GB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} GiB"
+msgstr ""
+
+msgid "{n} h ago"
+msgstr "{n} घंटे पहले"
+
+msgctxt "@plural"
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} आइटम"
+msgstr[1] "{n} आइटम्स"
+
+msgctxt "unit"
+msgid "{n} KB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} KiB"
+msgstr ""
+
+msgctxt "@plural"
+msgid "{n} Layer"
+msgid_plural "{n} Layers"
+msgstr[0] "{n} लेयर"
+msgstr[1] "{n} लेयर्स"
+
+msgctxt "unit"
+msgid "{n} MB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} MiB"
+msgstr ""
+
+msgid "{n} min ago"
+msgstr "{n} मिनट पहले"
+
+msgctxt "@plural"
+msgid "{n} step"
+msgid_plural "{n} steps"
+msgstr[0] "{n} चरण"
+msgstr[1] "{n} चरण"
+
+msgctxt "unit"
+msgid "{n} TB"
+msgstr ""
+
+msgctxt "unit"
+msgid "{n} TiB"
+msgstr ""
+
+msgid "−Bin"
+msgstr ""
+
+msgid "● Recording"
+msgstr "● रिकॉर्डिंग"
